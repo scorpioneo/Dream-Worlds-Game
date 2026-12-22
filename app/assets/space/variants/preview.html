@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Dream World — варианты солнца</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 28px; min-height: 100vh;
+    background:
+      radial-gradient(900px 600px at 12% 8%, rgba(92, 58, 180, .28), transparent 60%),
+      radial-gradient(800px 600px at 88% 92%, rgba(12, 120, 160, .22), transparent 60%),
+      #05060c;
+    color: #dbe4ff; font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  h1 { font-size: 20px; font-weight: 600; margin: 0 0 6px; letter-spacing: .2px; }
+  p.sub { margin: 0 0 22px; color: #8794b4; font-size: 13px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+  .card {
+    border: 1px solid rgba(120, 140, 200, .18); border-radius: 16px; overflow: hidden;
+    background: rgba(12, 16, 28, .72); backdrop-filter: blur(4px);
+  }
+  .shot {
+    aspect-ratio: 1 / 1; display: grid; place-items: center; position: relative;
+    background:
+      repeating-conic-gradient(rgba(255,255,255,.035) 0% 25%, transparent 0% 50%) 50% / 28px 28px,
+      radial-gradient(circle at 50% 50%, #0a1020, #05060c 70%);
+  }
+  .shot img { width: 92%; height: 92%; object-fit: contain; }
+  .meta { padding: 12px 14px 14px; }
+  .meta b { display: block; font-size: 14px; margin-bottom: 3px; }
+  .meta span { font-size: 12px; color: #8592b2; line-height: 1.45; display: block; }
+  .tag {
+    display: inline-block; margin-top: 8px; font-size: 11px; padding: 2px 8px;
+    border-radius: 999px; border: 1px solid rgba(124, 77, 255, .45); color: #b9a6ff;
+  }
+</style>
+</head>
+<body>
+  <h1>Солнце · 5 вариантов реалистичного рендера</h1>
+  <p class="sub">1024×1024 PNG, прозрачный фон. Показаны на шахматке — так видно альфа-канал.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="shot"><img src="sun_v1.png" alt="Вариант 1"></div>
+      <div class="meta"><b>1 · Классика</b><span>Жёлто-оранжевая фотосфера, грануляция, два пятна с полутенью, мягкая корона. Базовый универсальный вариант.</span><span class="tag">#FFC864 · тёплое</span></div>
+    </div>
+    <div class="card">
+      <div class="shot"><img src="sun_v2.png" alt="Вариант 2"></div>
+      <div class="meta"><b>2 · Термоядерное</b><span>Насыщенный красно-оранжевый диск, крупные протуберанцы на лимбе, плотная корона. Драматичный акцент.</span><span class="tag">#FF6E1B · горячее</span></div>
+    </div>
+    <div class="card">
+      <div class="shot"><img src="sun_v3.png" alt="Вариант 3"></div>
+      <div class="meta"><b>3 · Горячее</b><span>Бело-голубой перегретый диск, тонкая корона, минимум пятен. Холодный «звёздный» вид.</span><span class="tag">#F2FAFF · холодное</span></div>
+    </div>
+    <div class="card">
+      <div class="shot"><img src="sun_v4.png" alt="Вариант 4"></div>
+      <div class="meta"><b>4 · Затмение</b><span>Тёмный диск с яркой хромосферой, короной и стримерами. Для тёмных экранов и акцентных состояний.</span><span class="tag">#FFB15C · корона</span></div>
+    </div>
+    <div class="card">
+      <div class="shot"><img src="sun_v5.png" alt="Вариант 5"></div>
+      <div class="meta"><b>5 · Плазма</b><span>Кинематографичный малиново-красный диск с потоками плазмы. Ближе к неоновой стилистике Dream World.</span><span class="tag">#FF5A78 · неон</span></div>
+    </div>
+  </div>
+</body>
+</html>

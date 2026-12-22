@@ -1,0 +1,27 @@
+# Архивы (оригиналы не коммитим, они уже в git-истории)
+*.zip
+
+# Системные файлы Windows
+Thumbs.db
+desktop.ini
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
+
+# Локальные бэкапы (не коммитить)
+backups/
+
+# Собранные APK и локальные инструменты агента
+*.apk
+.opencode/
+opencode.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# ОС
+.DS_Store
