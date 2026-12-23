@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:supabase_flutter/supabase_flutter.dart' hide AuthException;
 
@@ -12,6 +13,9 @@ final Provider<SupabaseClient> supabaseClientProvider =
 final Provider<AuthService> authServiceProvider = Provider<AuthService>((
   Ref ref,
 ) {
+  if (kIsWeb) {
+    return MockAuthService();
+  }
   try {
     return SupabaseAuthService(ref.watch(supabaseClientProvider));
   } on AssertionError {
